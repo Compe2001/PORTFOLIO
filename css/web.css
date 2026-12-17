@@ -1,8 +1,8 @@
 .category-header {
   text-align: center;
   padding: 3rem 1rem;
-  background: linear-gradient(135deg, var(--accent-color), var(--card-bg));
-  color: #fff;
+  background: linear-gradient(135deg, var(--card-bg), var(--accent-soft));
+  color: var(--text-color);
   border-radius: 12px;
 }
 
@@ -16,13 +16,13 @@
   background: var(--card-bg);
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  box-shadow: 0 6px 18px rgba(var(--shadow-rgb), 0.10);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .project-card:hover {
   transform: scale(1.02);
-  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+  box-shadow: 0 12px 28px rgba(var(--shadow-rgb), 0.16);
 }
 
 .project-card img {
@@ -61,13 +61,13 @@
   display: inline-block;
   margin-top: 1rem;
   padding: 0.6rem 1.2rem;
-  background: var(--accent-color);
-  color: #fff;
+  background: var(--button-color);
+  color: var(--on-accent);
   border-radius: 6px;
   text-decoration: none;
   transition: background 0.3s ease;
 }
 
 .demo-btn:hover {
-  background: #333;
+  background: var(--button-secondary);
 }

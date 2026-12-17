@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portafolio de Casiel Nicolás Rodríguez Vázquez, diseñador gráfico y web.">
   <title>Creative Developer</title>
+  <!-- Aplica la apariencia guardada antes de cargar los estilos. -->
+  <script src="js/main.js"></script>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/preloader.css">
-  <link rel="stylesheet" href="css/PG.css">
+  <link rel="stylesheet" href="css/pg.css">
   <link rel="stylesheet" href="css/hero.css">
 </head>
 <body>
@@ -30,8 +32,8 @@
     <input type="text" id="searchInput" placeholder="Buscar..." /> 
     <button onclick="handleSearch()">🔍</button> 
   </div>
-  <button id="toggle-theme" class="theme-toggle">
-    <span>Modo 🌙 / ☀️</span>
+  <button type="button" id="toggle-theme" class="theme-toggle" aria-label="Personalizar apariencia">
+    Apariencia
   </button>
   <div id="searchResults"></div>
 </header>
@@ -102,10 +104,10 @@
         </li>
         <li>
           <span class="stat__num">+80</span>
-          <span class="stat__label">Proyectos entregados</span>
+          <span class="stat__label">Proyectos realizados</span>
         </li>
         <li>
-          <span class="stat__num">+30</span>
+          <span class="stat__num">+22</span>
           <span class="stat__label">Marcas acompañadas</span>
         </li>
       </ul>
@@ -113,7 +115,7 @@
     </div>
   </section>
 
-  <!-- ========== GALERÍA (la tuya, sin cambios) ========== -->
+  <!-- ========== GALERIA ========== -->
   <section class="about-me">
     <h2 class="gallery-title">Galería</h2>
     <section class="gallery">
@@ -163,7 +165,7 @@
           <img class="card-images" src="./public/img/motion.webp" alt="Imagen sección audiovisual">
         </a>
         <div class="card-content">
-          <h2>Audiovisual</h2>
+          <h2>Audiovisual - Edición de video y animación</h2>
           <p>Edición de video, audio y animaciones motion graphics para proyectos creativos.</p>
         </div>
       </div>
@@ -178,8 +180,8 @@
 </footer>
 
 <script src="js/preloader.js"></script>
-<script src="js/main.js"></script>
 <script src="js/searchbar.js"></script>
 <script src="js/backgrounds.js"></script>
+<script src="js/hero.js"></script>
 </body>
 </html>

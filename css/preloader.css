@@ -5,7 +5,7 @@
 #preloader {
   position: fixed;
   inset: 0;
-  background: #0d0d0d;
+  background: var(--bg-color, #ffffff);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -18,12 +18,12 @@
   font-family: 'Inter', sans-serif;
   font-size: clamp(1.6rem, 4vw, 2.4rem);
   font-weight: 500;
-  color: #ffffff;
+  color: var(--accent-color, #b42338);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   overflow: hidden;
   white-space: nowrap;
-  border-right: 2px solid #ffffff;
+  border-right: 2px solid var(--accent-color, #b42338);
   width: 0;
   animation:
     typing 1.8s steps(8, end) 0.4s forwards,
@@ -34,7 +34,7 @@
   margin-top: 28px;
   width: 120px;
   height: 2px;
-  background: rgba(255, 255, 255, 0.12);
+  background: var(--border-color, #ebdce0);
   border-radius: 2px;
   overflow: hidden;
 }
@@ -42,7 +42,7 @@
 .loader-bar {
   height: 100%;
   width: 0%;
-  background: #ffffff;
+  background: var(--accent-color, #b42338);
   animation: bar-fill 2.4s ease-in-out 0.2s forwards;
 }
 

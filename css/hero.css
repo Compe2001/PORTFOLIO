@@ -22,16 +22,16 @@
   pointer-events: none;
   background: radial-gradient(
     600px circle at var(--mx, 60%) var(--my, 40%),
-    rgba(0, 188, 198, 0.10),
+    rgba(var(--accent-rgb), 0.10),
     transparent 65%
   );
   transition: background 0.2s ease-out;
 }
 
-body.dark-mode .hero__spotlight {
+:root[data-mode="dark"] body .hero__spotlight {
   background: radial-gradient(
     600px circle at var(--mx, 60%) var(--my, 40%),
-    rgba(40, 169, 202, 0.14),
+    rgba(var(--accent-rgb), 0.14),
     transparent 65%
   );
 }
@@ -52,8 +52,8 @@ body.dark-mode .hero__spotlight {
 .hero-image:hover .profile-image {
   transform: scale(1.02);
   box-shadow:
-    0 20px 70px rgba(0, 188, 198, 0.25),
-    0 0 0 6px rgba(0, 188, 198, 0.06);
+    0 20px 70px rgba(var(--accent-rgb), 0.25),
+    0 0 0 6px rgba(var(--accent-rgb), 0.06);
 }
 
 /* ------------------------------------------------------------
