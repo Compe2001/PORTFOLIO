@@ -5,7 +5,7 @@ let isLoading = true; // Para saber si ya cargó
 // 2. Carga asíncrona con async/await (más legible)
 async function loadData() {
   try {
-    const response = await fetch("../data/searchdata.json");
+    const response = await fetch("./data/searchdata.json");
     searchData = await response.json();
     isLoading = false;
     console.log("Datos listos para buscar");
